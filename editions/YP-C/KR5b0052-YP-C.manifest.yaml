@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5b0052/YP-C/v1
+canonical_location: https://kanripo.org/bkk/KR5b0052/YP-C/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 太上洞玄寶元上經
+  date: '2015-08-28 23:48:02.126460'
+  source:
+    repository: kanripo
+    path: KR5b0052
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: YP-C
+    label: 【原版道藏輯要】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5b0052_000-YP-C.yaml, hash: 'sha256:351217dfb4996251477307b2b1ddf6eebddf39a3cf1794850ce3124ff9a255fb'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5b0052_000-YP-C.markers.yaml, hash: 'sha256:2f0e80f8b363f4eb6537b13791a68f8d3b5dc7ff8aa7efc11069216cdf2e44b0'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5b0052_YP-C_04fangji-05-0033a
+    span:
+    - body
+    - 0
+    - 6809
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:c5853d34839e85bd7082cea353ac5e7a197657c41132b12a628ff71f7099c7e9

@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR5b0052/CK-KZ-jye/v1
+canonical_location: https://kanripo.org/bkk/KR5b0052/CK-KZ-jye/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 太上洞玄寶元上經
+  date: '2015-08-28 23:48:02.126460'
+  source:
+    repository: kanripo
+    path: KR5b0052
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: CK-KZ-jye
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5b0052_000-CK-KZ-jye.yaml, hash: 'sha256:6ef02207dc5173ee5be5d3835fd4f7639cad7bb305e22415875190061e46e0da'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5b0052_000-CK-KZ-jye.markers.yaml, hash: 'sha256:6c740eccaa67bc9a95b92f5ad8c127b3c7fc8a6f55dfafd6efd98b21ad0d7d99'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5b0052_CK-KZ-jye_000-h1
+    span:
+    - body
+    - 0
+    - 6809
+  label: 太上洞玄寶元上經
+  type: section
+  level: 1
+hash: sha256:beac5db3f1ceebc2e9b0fde062096fc2dc1059ba128a5e5d94978ca81aee12a8

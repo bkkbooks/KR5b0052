@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5b0052/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5b0052/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 太上洞玄寶元上經
+  date: '2015-08-28 23:48:02.126460'
+  source:
+    repository: kanripo
+    path: KR5b0052
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5b0052_000-ZTDZ.yaml, hash: 'sha256:7df09ef052d6979274dcdea49fb2f045c52976aa410aefa4d53853b98c922742'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5b0052_000-ZTDZ.markers.yaml, hash: 'sha256:e3d6aeb4b2cef15e5f5ad22d14d5f4f45047cfb5126b5d7e7a35b3dc1f9c4c2a'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5b0052_SJB_000-060252c
+    span:
+    - body
+    - 0
+    - 6818
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:c6408b1d20f66bc20e705d1399dc963107d5189274d1db294465975f6541fad9
