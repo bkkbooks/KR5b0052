@@ -24,7 +24,7 @@ assets:
   parts:
   - {seq: 0, filename: KR5b0052_000-CK-KZ-jye.yaml, hash: 'sha256:6ef02207dc5173ee5be5d3835fd4f7639cad7bb305e22415875190061e46e0da'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR5b0052_000-CK-KZ-jye.markers.yaml, hash: 'sha256:6c740eccaa67bc9a95b92f5ad8c127b3c7fc8a6f55dfafd6efd98b21ad0d7d99'}
+  - {seq: 0, role: markers, filename: assets/KR5b0052_000-CK-KZ-jye.markers.yaml, hash: 'sha256:dbf2e37262f30be63e9b689ee2aee917859ab22383f75c7793c2a9c0b5ed94c6'}
 table_of_contents:
 - ref:
     seq: 0
@@ -36,4 +36,4 @@ table_of_contents:
   label: 太上洞玄寶元上經
   type: section
   level: 1
-hash: sha256:beac5db3f1ceebc2e9b0fde062096fc2dc1059ba128a5e5d94978ca81aee12a8
+hash: sha256:5b0bbeff83078eb08f808a6cdcb9946d37c71b2c9a2d0cecd7bba6b433f0db01
